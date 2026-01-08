@@ -104,3 +104,4 @@ Model, daha önce görmediği görüntüler üzerinde de başarılı sonuçlar �
 ## 👤 Geliştirici
 
 **Sirayat Allahverdiyev**  
+**Aytunc Gunes**
